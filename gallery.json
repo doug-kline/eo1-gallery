@@ -1,6 +1,6 @@
 {
-  "image_duration": 60,
-  "video_duration": 60,
+  "image_duration": 600,
+  "video_duration": 600,
   "shuffle": true,
   "transition": 3,
   "titles": {},
